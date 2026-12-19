@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ttest_generation",
+  "source_file": "BoomersVsMillenials_TTEST.sas",
+  "source_blob_sha": "b21c76a3800228046f0aa7cf7e7f87937cdb126a",
+  "source_commit": "7fe09ba2c1bf609a6cbe783e40c04c623100a3d6",
+  "notes": "Boomers vs Millennials employment t-test; script is byte-identical to upstream (inline datalines); autoexec only caps obs at 100."
+}
